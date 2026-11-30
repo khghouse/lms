@@ -36,7 +36,7 @@ export function roundHalfUp(value: number, digits: number): number {
  * 카테고리 환산 점수 = (카테고리 득점률) × 반영 비율.
  * - sum: Σ점수 / Σ만점
  * - average: 평가별 득점률의 평균
- * 면제(EX)는 분자·분모 모두에서 뺀다. 미제출(null)은 정책에 따라 0점 또는 제외.
+ * 면제(EX)는 분자, 분모 모두에서 뺀다. 미제출(null)은 정책에 따라 0점 또는 제외.
  * 계산 가능한 평가가 하나도 없으면 null.
  */
 export function categoryScore(
@@ -71,7 +71,7 @@ export function totalScore(
   return roundHalfUp(sum, digits);
 }
 
-/** 붙여넣기·입력 텍스트를 점수로 해석한다. 잘못된 값은 예외를 던진다. */
+/** 붙여넣기, 입력 텍스트를 점수로 해석한다. 잘못된 값은 예외를 던진다. */
 export function parseScoreText(text: string, maxScore: number): Score {
   const t = text.trim();
   if (t === '' || t === '미제출' || t === '-') return null;

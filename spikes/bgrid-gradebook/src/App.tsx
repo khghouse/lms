@@ -105,7 +105,7 @@ export default function App() {
     () => [
       ...allCategories.map(c => ({
         id: `g-${c.id}`,
-        label: `${c.label} · ${c.weight}% · ${c.aggregation === 'sum' ? '합계' : '평균'}`,
+        label: `${c.label} (${c.weight}%, ${c.aggregation === 'sum' ? '합계' : '평균'})`,
         children: c.assessments.map(a => a.id),
       })),
       {
@@ -157,9 +157,9 @@ export default function App() {
   return (
     <main className="page">
       <header className="page-head">
-        <h1>과학 2학년 · 성적부 (BGrid 검증용)</h1>
+        <h1>과학 2학년 성적부 (BGrid 검증용)</h1>
         <p>
-          점수 셀: 더블클릭·Enter·바로 입력으로 편집. 빈 값 = 미제출, <code>EX</code> = 면제. 엑셀에서 복사한 점수를 붙여넣을 수 있습니다.
+          점수 셀: 더블클릭, Enter, 바로 입력으로 편집. 빈 값 = 미제출, <code>EX</code> = 면제. 엑셀에서 복사한 점수를 붙여넣을 수 있습니다.
         </p>
       </header>
       <div className="toolbar">

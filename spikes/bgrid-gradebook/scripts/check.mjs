@@ -142,7 +142,7 @@ try {
     record('paste.invalid-rejected-with-error', after === before && msg.includes('parseValueFailed'), { before, after, message: msg });
   }
 
-  // 7) 범위 복사(Ctrl+C) → 엑셀 형식(탭·줄바꿈) 텍스트
+  // 7) 범위 복사(Ctrl+C) → 엑셀 형식(탭, 줄바꿈) 텍스트
   {
     await page.locator(cell(4, COL.lab1)).click();
     await page.keyboard.press('Shift+ArrowRight');
@@ -201,11 +201,11 @@ try {
     await page.keyboard.press('Escape');
     record('ime.enter-during-composition', null, {
       editorKeptOpen: editorValue !== null, editorValue, cellAfterEnter: JSON.stringify(c),
-      note: '조합 중 Enter를 편집 종료로 처리하지 않음(중복 입력 방지 동작). 실제 입력기에서 Enter 한 번에 확정·저장되는지는 수동 확인 필요',
+      note: '조합 중 Enter를 편집 종료로 처리하지 않음(중복 입력 방지 동작). 실제 입력기에서 Enter 한 번에 확정, 저장되는지는 수동 확인 필요',
     });
   }
 
-  // 9) 엑셀·CSV 내보내기
+  // 9) 엑셀, CSV 내보내기
   {
     const [dl] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: '엑셀(xlsx) 내보내기' }).click()]);
     const xlsx = path.join(OUT, 'export.xlsx');
@@ -245,7 +245,7 @@ try {
     record('a11y.tree-has-rows-cells-headers', hasRows && hasCells && hasColumnHeaders, { hasRows, hasCells, hasColumnHeaders, firstLines: tree.split('\n').slice(0, 8) });
   }
 
-  // 11) 키보드만으로 이동·편집
+  // 11) 키보드만으로 이동, 편집
   {
     await page.locator('[role=grid]').focus();
     await page.keyboard.press('Control+Home');
