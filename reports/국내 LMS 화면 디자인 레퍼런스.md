@@ -415,6 +415,8 @@ KWCAG 2.2는 4원칙, 14지침, 33개 검사항목으로, 2022년 개정에서 9
 
 ## 5. Claude Design 브리프: 붙여 넣어 바로 쓰는 텍스트 블록
 
+> **대체됨 (2026-12-23).** Claude Design에는 [디자인 방향과 Claude Design 요청문](<../docs/디자인 방향과 Claude Design 요청문.md>)을 쓴다. 다른 서비스의 화면을 캡처해 참고 이미지로 넣지 않기로 해서, 아래 브리프와 6절의 수집 체크리스트는 조사 기록으로만 남긴다.
+
 ### 사용 순서
 
 Claude Design에서는 먼저 아래 디자인 시스템 브리프로 토큰과 컴포넌트 시트를 만들고, 그 결과를 기준으로 화면 브리프를 하나씩 넣는 순서를 권한다. 국내 커뮤니티에 Claude Design에 디자인 시스템을 등록하는 실습 글이 있으니 등록 절차는 이를 참고한다 ([GPTers 실습](https://www.gpters.org/llm-service/post/claude-design-design-system-SEMhQaG7xNQDADC); [브런치](https://brunch.co.kr/@wybook/2288)). KRDS 사이트의 Figma 에셋이나 토큰 정리(oh-my-design.kr의 DESIGN.md 형식)를 함께 넣으면 셸 컴포넌트를 빠르게 맞출 수 있다 〔추정〕. 6절 체크리스트로 모은 스크린샷은 각 화면 브리프에 "참고 이미지"로 첨부하되, 브리프의 문구는 이미지를 따라 하라는 것이 아니라 **필수 요소와 금지 사항을 지키라는 지시**로 쓴다. 아래 블록은 모두 〔추정〕 수준의 설계 제안이며, 괄호 안 ID는 기획서 요구사항이다.
