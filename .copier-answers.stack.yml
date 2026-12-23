@@ -1,0 +1,16 @@
+# Copier가 관리합니다. 직접 고치지 않습니다.
+_commit: v1.0.0
+_src_path: https://github.com/khghouse/go-nextjs-template
+db_name: lms
+db_port: 5433
+db_user: lms
+dev_api_port: 8081
+dev_web_port: 3001
+e2e_api_port: 18081
+e2e_web_port: 13001
+integration_qa_api_port: 8281
+integration_qa_web_port: 3201
+project_slug: lms
+qa_api_port: 8181
+qa_web_port: 3101
+

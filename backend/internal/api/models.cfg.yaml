@@ -1,0 +1,7 @@
+# 리소스 파일(<resource>.yaml)의 모델을 생성한다. 출력 파일은 go:generate의 -o로 정한다.
+package: api
+generate:
+  models: true
+# 리소스 파일은 따로 생성되어 enum 상수의 이름이 겹쳐도 알 수 없다. enum 값 앞에 타입 이름을 붙인다.
+compatibility:
+  always-prefix-enum-values: true

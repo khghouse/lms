@@ -1,0 +1,25 @@
+# 로컬 개발과 테스트용 PostgreSQL
+# 개발 DB: lms. 테스트 DB와 E2E DB는 scripts/check.sh가 만듭니다.
+# name을 고정해 어느 worktree에서 실행해도 같은 컨테이너와 볼륨을 씁니다(harness ADR-0025).
+# bind mount를 두지 않습니다. 경로가 worktree마다 달라 컨테이너가 다시 만들어집니다.
+name: lms
+
+services:
+  db:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_USER: lms
+      POSTGRES_PASSWORD: lms
+      POSTGRES_DB: lms
+    ports:
+      - "5433:5432"
+    volumes:
+      - db-data:/var/lib/postgresql
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lms -d lms"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+
+volumes:
+  db-data:
